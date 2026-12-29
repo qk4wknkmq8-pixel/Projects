@@ -1,0 +1,7 @@
+[server]
+# Only this computer can open the app (not other people on your Wi-Fi).
+address = "localhost"
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
